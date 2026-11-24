@@ -1,0 +1,6 @@
+config.php
+.env
+.env.*
+!.env.example
+node_modules/
+.expo/
